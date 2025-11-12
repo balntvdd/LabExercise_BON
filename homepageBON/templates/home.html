@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Homepage - BON</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the University of the Assumption</h1>
+        <p>City of San Fernando, Pampanga</p>
+        <p>College of Information Technology and Computer Learning Sciences</p>
+        <p>First Semester | AY 2025-2026</p>
+
+        <p>Welcome to our site! Explore our pages using the navigation below.</p>
+
+        <div class="nav-buttons">
+            <a href="{% url 'login' %}">Login</a>
+            <a href="{% url 'about' %}">About Us</a>
+            <a href="{% url 'contact' %}">Contact Us</a>
+        </div>
+    </div>
+</body>
+</html>
